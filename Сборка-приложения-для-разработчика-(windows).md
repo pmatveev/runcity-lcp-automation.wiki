@@ -14,5 +14,4 @@
 8. Запустите проект
 * в окне Run As выберите Run on Server
 * выберите "Manually define a new server" - Tomcat v9.0 Server. Укажите "Always use this server when running this project"
-* 
 
