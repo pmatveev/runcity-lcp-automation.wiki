@@ -13,7 +13,17 @@
 |нет
 |Если передано, отображается ошибка invalid username/password
 |}
-'''Действие:''' JSP common/login
+'''Действие:''' JSP /common/login
+===/register===
+'''Действие:''' JSP /common/register
+===/home===
+'''Действие:''' перенаправление на /secure/home
+===/secure/home===
+'''Действие:''' JSP /secure/home
+===/secure/categories===
+'''Действие:''' JSP /secure/categories
+===/secure/users===
+'''Действие:''' JSP /secure/users
 ==Post==
 =REST API=
 ==Get==
