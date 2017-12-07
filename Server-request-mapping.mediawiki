@@ -25,6 +25,33 @@
 ===/secure/users===
 '''Действие:''' JSP /secure/users
 ==Post==
+===/register===
+'''Параметры:'''
+{|
+!Имя
+!Тип
+!Значение
+|-
+| username
+| string
+| имя пользователя
+|-
+| credentials 
+| string
+| отображаемое имя
+|-
+| password
+| string
+| пароль
+|-
+| password2
+| string
+| подтверждение пароля
+|-
+| email
+| string
+| электронная почта
+|}
 =REST API=
 ==Get==
 ==Post==
