@@ -1,7 +1,7 @@
 =HTTP mapping=
 ==Get==
 ===/===
-'''Действие:''' перенаправление на /login
+'''Результат:''' перенаправление на /login
 ===/login===
 '''Параметры:'''
 {|
@@ -13,17 +13,17 @@
 |нет
 |Если передано, отображается ошибка invalid username/password
 |}
-'''Действие:''' JSP /common/login
+'''Результат:''' JSP /common/login
 ===/register===
-'''Действие:''' JSP /common/register
+'''Результат:''' JSP /common/register
 ===/home===
-'''Действие:''' перенаправление на /secure/home
+'''Результат:''' перенаправление на /secure/home
 ===/secure/home===
-'''Действие:''' JSP /secure/home
+'''Результат:''' JSP /secure/home
 ===/secure/categories===
-'''Действие:''' JSP /secure/categories
+'''Результат:''' JSP /secure/categories
 ===/secure/users===
-'''Действие:''' JSP /secure/users
+'''Результат:''' JSP /secure/users
 ==Post==
 ===/register===
 '''Параметры:'''
@@ -52,6 +52,7 @@
 | string
 | электронная почта
 |}
+'''Результат:''' перенаправление на /login
 =REST API=
 ==Get==
 ==Post==
