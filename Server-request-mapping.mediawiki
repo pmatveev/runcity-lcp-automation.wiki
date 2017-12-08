@@ -28,29 +28,11 @@
 ===/register===
 '''Параметры:'''
 {|
-!Имя
 !Тип
-!Значение
+!Обязательно
 |-
-| username
-| string
-| имя пользователя
-|-
-| credentials 
-| string
-| отображаемое имя
-|-
-| password
-| string
-| пароль
-|-
-| password2
-| string
-| подтверждение пароля
-|-
-| email
-| string
-| электронная почта
+| ConsumerRegisterForm
+| да
 |}
 '''Результат:''' перенаправление на /login
 =REST API=
@@ -92,32 +74,10 @@
 | ID категории
 |}
 
-'''Результат:''' данные категории с указанным id
-{|
-!Имя
-!Тип
-!Значение
-|-
-| id
-| long
-| id категории
-|-
-| name
-| FormLocalizedString
-| имя категории
-|-
-| prefix
-| string
-| префикс категории
-|-
-| fontColor
-| string
-| цвет шрифта
-|-
-| bgColor
-| string
-| цвет фона
-|}
+'''Результат:''' данные категории с указанным id - см. CategoryCreateEditForm
+
+===/api/v1/categoryTable===
+'''Результат:''' массив всех пользователей, зарегистрированных в системе - см. CategoryTable
 
 ===/api/v1/consumerEdit/{id}===
 '''Параметры:'''
@@ -219,7 +179,8 @@
 |}
 ==Post==
 =Типы данных=
-==FormListboxActive==
+==Простые==
+===FormListboxActive===
 {|
 ! Формат
 ! Описание
@@ -227,7 +188,7 @@
 | boolean
 | Признак активности
 |}
-==FormListboxUserRole==
+===FormListboxUserRole===
 {|
 ! Формат
 ! Описание
@@ -235,7 +196,7 @@
 | string[]
 | Массив кодов ролей пользователя
 |}
-==FormLocalizedString==
+===FormLocalizedString===
 {|
 ! Формат
 ! Описание
@@ -243,11 +204,86 @@
 | map(string, string)
 | код локали: локализованное значение
 |}
-==RestResponseClass==
+===RestResponseClass===
 {|
 ! Формат
 ! Описание
 |-
 | enum (INFO, ERROR)
 | Тип ответа
+|}
+==Агрегирующие==
+===CategoryCreateEditForm===
+{|
+!Имя
+!Тип
+!Значение
+|-
+| id
+| long
+| id категории
+|-
+| name
+| FormLocalizedString
+| имя категории
+|-
+| prefix
+| string
+| префикс категории
+|-
+| fontColor
+| string
+| цвет шрифта
+|-
+| bgColor
+| string
+| цвет фона
+|}
+===CategoryTable===
+{|
+!Имя
+!Тип
+!Значение
+|-
+| data
+| []
+| массив ответа: см. данные ниже
+|-
+| > id
+| long
+| id категории
+|-
+| > name
+| FormLocalizedString
+| имя категории
+|-
+| > prefix 
+| string
+| http-вставка: бейдж (префикс с примененными цветами)
+|}
+===ConsumerRegisterForm===
+{|
+!Имя
+!Тип
+!Значение
+|-
+| username
+| string
+| имя пользователя
+|-
+| credentials 
+| string
+| отображаемое имя
+|-
+| password
+| string
+| пароль
+|-
+| password2
+| string
+| подтверждение пароля
+|-
+| email
+| string
+| электронная почта
 |}
