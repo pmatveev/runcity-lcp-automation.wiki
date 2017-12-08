@@ -103,7 +103,7 @@
 | id категории
 |-
 | name
-| LocalizedString
+| FormLocalizedString
 | имя категории
 |-
 | prefix
@@ -235,7 +235,7 @@
 | string[]
 | Массив кодов ролей пользователя
 |}
-==LocalizedString==
+==FormLocalizedString==
 {|
 ! Формат
 ! Описание
